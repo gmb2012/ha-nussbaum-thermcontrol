@@ -1,0 +1,71 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nussbaum Therm-Control",
+        "description": "Address of the base station in your network. Everything runs locally; no Nussbaum account is needed.",
+        "data": {
+          "host": "IP address or hostname"
+        }
+      },
+      "reconfigure": {
+        "title": "Change address",
+        "description": "New address of the same base station.",
+        "data": {
+          "host": "IP address or hostname"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach the base station.",
+      "password_protected": "The base station is password-protected, which is not supported.",
+      "wrong_station": "A different base station answers at this address."
+    },
+    "abort": {
+      "already_configured": "This base station is already configured.",
+      "reconfigure_successful": "The address was changed."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery_level": {
+        "name": "Battery level"
+      },
+      "signal_strength": {
+        "name": "Signal strength"
+      }
+    },
+    "select": {
+      "operating_mode": {
+        "name": "Operating mode",
+        "state": {
+          "heating": "Heating",
+          "cooling": "Cooling",
+          "standby": "Standby"
+        }
+      },
+      "profile_mode": {
+        "name": "Profile mode",
+        "state": {
+          "manual": "Manual (schedule in Home Assistant)",
+          "profile": "Weekly profile of the station",
+          "setback": "Setback"
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "command_failed": {
+      "message": "The base station did not accept the command: {error}"
+    },
+    "mode_is_global": {
+      "message": "Heating and cooling apply to the whole base station. Use its select \"Operating mode\" instead."
+    },
+    "password_protected": {
+      "message": "The base station is password-protected, which is not supported."
+    },
+    "wrong_station": {
+      "message": "A different base station answers at the configured address. Change the address via Reconfigure."
+    }
+  }
+}

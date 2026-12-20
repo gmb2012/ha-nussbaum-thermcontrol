@@ -1,0 +1,14 @@
+{
+  "domain": "nussbaum_thermcontrol",
+  "name": "Nussbaum Therm-Control",
+  "codeowners": [
+    "@gmb2012"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/gmb2012/ha-nussbaum-thermcontrol",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/gmb2012/ha-nussbaum-thermcontrol/issues",
+  "requirements": [],
+  "version": "0.2.0"
+}
